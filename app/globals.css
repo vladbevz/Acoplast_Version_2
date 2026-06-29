@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Color tokens (RGB channels for Tailwind opacity support) ─── */
+:root {
+  --color-rose-vif:    232 25 125;
+  --color-vert-olive:  150 168 32;
+  --color-anthracite:  28 28 28;
+  --color-blanc-casse: 249 249 247;
+}
+
+/* ─── Base ─── */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: rgb(var(--color-blanc-casse));
+  color: rgb(var(--color-anthracite));
+}
+
+/* ─── Scrollbar ─── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgb(var(--color-anthracite));
+}
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--color-rose-vif) / 0.5);
+  border-radius: 3px;
+}
+
+/* ─── Selection ─── */
+::selection {
+  background: rgb(var(--color-rose-vif) / 0.2);
+  color: rgb(var(--color-anthracite));
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
